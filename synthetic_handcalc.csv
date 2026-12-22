@@ -1,0 +1,3 @@
+order_id,date,region,category,quantity,unit_price,unit_cost,returned
+SYN-1,2026-01-05,North,Electronics,10,100,60,1
+SYN-2,2026-01-06,North,Office,5,120,80,0

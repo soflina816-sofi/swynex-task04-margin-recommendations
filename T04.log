@@ -1,0 +1,9 @@
+raw=2 clean=2 excluded=0 baseline_gp=200.00 margin=33.3333%
+rank 1: Cut returns in Electronics and Accessories: low=100.00 base=200.00 high=300.00
+rank 2: Raise price on the 120 and 250 price tiers: low=30.00 base=60.00 high=60.00
+rank 3: Negotiate unit costs for Accessories and Office: low=20.00 base=40.00 high=60.00
+combined base 300.0
+/home/claude/t4/scripts/recommend.py:47: RuntimeWarning: invalid value encountered in scalar divide
+  cat = g.groupby('category').apply(lambda d: pd.Series(dict(rate=d.returned.mean(), margin=1 - (d[d.returned == 0].cost.sum() / d[d.returned == 0].sales.sum()), sales=d[d.returned == 0].sales.sum())), include_groups=False)
+expected={'returns': 200.0, 'cost': 40.0, 'price': 60.0}
+observed={'returns': 200.0, 'cost': 40.0, 'price': 60.0}

@@ -1,0 +1,2 @@
+exit_code=1
+ERROR: Assumption cost_cut=1.5 is outside the allowed range 0 to 0.2

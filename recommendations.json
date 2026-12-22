@@ -1,0 +1,218 @@
+{
+ "params": {
+  "cost_cut": 0.02,
+  "ret_cut": 0.25,
+  "price_up": 0.01,
+  "volume_change": -0.01
+ },
+ "observed": {
+  "base_sales": 699180.0,
+  "base_cost": 454517.12,
+  "base_gp": 244662.88,
+  "base_margin": 0.3499283160273463,
+  "raw": 525,
+  "clean": 483,
+  "excluded": 42,
+  "returned_count": 39,
+  "return_rate": 0.08074534161490683,
+  "returned_sales": 55790.0,
+  "returned_gp": 20567.19,
+  "date_min": "2026-01-01",
+  "date_max": "2026-05-30",
+  "ret_target_sales": 37540.0,
+  "ret_target_cost": 22550.879999999997,
+  "cost_target_cost": 216233.28999999998,
+  "tier_sales": 173450.0,
+  "tier_cost": 115231.32,
+  "ret_target_gp": 14989.120000000003,
+  "category": {
+   "Accessories": {
+    "rate": 0.09734513274336283,
+    "margin": 0.3432329031015219,
+    "sales": 155730.0
+   },
+   "Electronics": {
+    "rate": 0.10077519379844961,
+    "margin": 0.3551887805958578,
+    "sales": 180580.0
+   },
+   "Home": {
+    "rate": 0.064,
+    "margin": 0.3602319768968234,
+    "sales": 190450.0
+   },
+   "Office": {
+    "rate": 0.0603448275862069,
+    "margin": 0.33908508293701434,
+    "sales": 172420.0
+   }
+  },
+  "tier_margin": {
+   "80": 0.36173841292134823,
+   "120": 0.33566707317073174,
+   "250": 0.3356447484909456,
+   "450": 0.3564054580896686,
+   "900": 0.35300374567201753
+  }
+ },
+ "levers": [
+  {
+   "key": "returns",
+   "name": "Cut returns in Electronics and Accessories",
+   "scenarios": {
+    "low": {
+     "delta_sales": 4692.5,
+     "delta_gp": 1873.640000000014,
+     "delta_pct": 0.007658047677686186,
+     "new_margin": 0.3502573548476464,
+     "margin_pts": 0.032903882030010934,
+     "params": {
+      "cost_cut": 0.01,
+      "ret_cut": 0.125,
+      "price_up": 0.005,
+      "volume_change": -0.01
+     }
+    },
+    "base": {
+     "delta_sales": 9385.0,
+     "delta_gp": 3747.280000000028,
+     "delta_pct": 0.015316095355372372,
+     "new_margin": 0.3505820355224997,
+     "margin_pts": 0.06537194951534153,
+     "params": {
+      "cost_cut": 0.02,
+      "ret_cut": 0.25,
+      "price_up": 0.01,
+      "volume_change": -0.01
+     }
+    },
+    "high": {
+     "delta_sales": 14077.5,
+     "delta_gp": 5620.919999999984,
+     "delta_pct": 0.02297414303305832,
+     "new_margin": 0.35090244406823623,
+     "margin_pts": 0.09741280408899211,
+     "params": {
+      "cost_cut": 0.03,
+      "ret_cut": 0.375,
+      "price_up": 0.015,
+      "volume_change": -0.01
+     }
+    }
+   },
+   "rank": 2
+  },
+  {
+   "key": "cost",
+   "name": "Negotiate unit costs for Accessories and Office",
+   "scenarios": {
+    "low": {
+     "delta_sales": 0.0,
+     "delta_gp": 2162.3328999999794,
+     "delta_pct": 0.008838009672738175,
+     "new_margin": 0.353020985869161,
+     "margin_pts": 0.3092669841814666,
+     "params": {
+      "cost_cut": 0.01,
+      "ret_cut": 0.125,
+      "price_up": 0.005,
+      "volume_change": -0.01
+     }
+    },
+    "base": {
+     "delta_sales": 0.0,
+     "delta_gp": 4324.665799999959,
+     "delta_pct": 0.01767601934547635,
+     "new_margin": 0.35611365571097564,
+     "margin_pts": 0.6185339683629332,
+     "params": {
+      "cost_cut": 0.02,
+      "ret_cut": 0.25,
+      "price_up": 0.01,
+      "volume_change": -0.01
+     }
+    },
+    "high": {
+     "delta_sales": 0.0,
+     "delta_gp": 6486.9986999999965,
+     "delta_pct": 0.026514029018214764,
+     "new_margin": 0.3592063255527904,
+     "margin_pts": 0.9278009525444109,
+     "params": {
+      "cost_cut": 0.03,
+      "ret_cut": 0.375,
+      "price_up": 0.015,
+      "volume_change": -0.01
+     }
+    }
+   },
+   "rank": 1
+  },
+  {
+   "key": "price",
+   "name": "Raise price on the 120 and 250 price tiers",
+   "scenarios": {
+    "low": {
+     "delta_sales": -875.9224999998696,
+     "delta_gp": 276.3907000001054,
+     "delta_pct": 0.0011296797454526221,
+     "new_margin": 0.3507630537929947,
+     "margin_pts": 0.08347377656484078,
+     "params": {
+      "cost_cut": 0.01,
+      "ret_cut": 0.125,
+      "price_up": 0.005,
+      "volume_change": -0.01
+     }
+    },
+    "base": {
+     "delta_sales": -17.34499999997206,
+     "delta_gp": 1134.968200000003,
+     "delta_pct": 0.0046389064005132406,
+     "new_margin": 0.35156032211131183,
+     "margin_pts": 0.16320060839655204,
+     "params": {
+      "cost_cut": 0.02,
+      "ret_cut": 0.25,
+      "price_up": 0.01,
+      "volume_change": -0.01
+     }
+    },
+    "high": {
+     "delta_sales": 841.2324999999255,
+     "delta_gp": 1993.5456999999005,
+     "delta_pct": 0.00814813305557386,
+     "new_margin": 0.3523556347271223,
+     "margin_pts": 0.2427318699775971,
+     "params": {
+      "cost_cut": 0.03,
+      "ret_cut": 0.375,
+      "price_up": 0.015,
+      "volume_change": -0.01
+     }
+    }
+   },
+   "rank": 3
+  }
+ ],
+ "combined": {
+  "low": {
+   "delta_gp": 4320.9013103750185,
+   "delta_pct": 0.01766063290996582,
+   "new_margin": 0.3541773435653468,
+   "margin_pts": 0.4249027538000494
+  },
+  "base": {
+   "delta_gp": 9260.104104499973,
+   "delta_pct": 0.0378484227133269,
+   "new_margin": 0.35837116896348625,
+   "margin_pts": 0.8442852936139944
+  },
+  "high": {
+   "delta_gp": 14235.421582374955,
+   "delta_pct": 0.058183822500474755,
+   "new_margin": 0.36254559468788083,
+   "margin_pts": 1.2617278660534526
+  }
+ }
+}

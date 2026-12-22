@@ -1,0 +1,5 @@
+raw=525 clean=483 excluded=42 baseline_gp=244662.88 margin=34.9928%
+rank 1: Negotiate unit costs for Accessories and Office: low=2162.33 base=4324.67 high=6487.00
+rank 2: Cut returns in Electronics and Accessories: low=1873.64 base=3747.28 high=5620.92
+rank 3: Raise price on the 120 and 250 price tiers: low=276.39 base=1134.97 high=1993.55
+combined base 9260.1
